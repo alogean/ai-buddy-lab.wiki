@@ -1,4 +1,4 @@
 Welcome to the ai-buddy-lab wiki!
-# Values and Vision
+* [Values and Vision](https://github.com/alogean/ai-buddy-lab/wiki/Values-and-Vision)
 
 
